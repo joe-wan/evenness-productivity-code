@@ -59,3 +59,8 @@ JW wrote all code and documentation in this repository with input from all autho
 ## Funding
 JW is supported by a postdoctoral subsidy from the NTU Office of Research and Development (114L4000-1) and an FWF ESPRIT Fellowship.
 This research was funded in whole or in part by the Austrian Science Fund (FWF) [10.55776/ESP4321625](https://doi.org/10.55776/ESP4321625).
+
+
+## License
+Except where otherwise noted, this repository is licensed under the
+[Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/).
