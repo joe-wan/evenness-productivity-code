@@ -1,0 +1,23 @@
+
+Loading data from inputs/
+-------------------------
+Species: Ac, Ao, Cj, Fr, Hl, Lv, Pl, Ra 
+
+
+Evenness--productivity relationships (Fig. 6)
+---------------------------------------------
+Final evenness--productivity relationship:
+    slope: -2.499224 
+    p = 0.0001221757 
+
+Fig. 6c: Pairwise fitness--function relationship, excluding bad species
+-----------------------------------------------------------------------
+Productivity--fitness relationship:
+    slope: 0.006707665 
+    p = 0.03610667 
+
+Supplementary Fig. S4.1: Fitness--function including species with constrained fits
+----------------------------------------------------------------------------------
+Productivity--fitness relationship including all species:
+    slope: 0.006082851 
+    p = 0.02437936 

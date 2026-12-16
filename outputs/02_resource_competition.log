@@ -1,0 +1,24 @@
+
+Loading data from inputs/
+-------------------------
+
+Simulating process 1 (productivity variation)
+---------------------------------------------
+    Range: cK = 1 to 2.5 
+    Final evenness: 1E = 0.7000872 
+    Final scaled productivity = 3.67302 
+    Evenness-function slope = -0.006230579 
+
+Simulating process 2 (fitness--function)
+----------------------------------------
+    Range: cFD = 0 to 0.037 
+    Final evenness: 1E = 0.7019608 
+    Final scaled productivity = 4.175511 
+    Evenness-function slope = -2.163994 
+
+Simulating process 3 (destabilization)
+--------------------------------------
+    Range: cND = 0 to 1.03 
+    Final evenness: 1E = 0.6981338 
+    Final scaled productivity = 1.328177 
+    Evenness-function slope = 10.73749 

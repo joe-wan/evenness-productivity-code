@@ -1,0 +1,110 @@
+
+Tests for Fig. 2a (study type)
+------------------------------
+ANOVA for effect of study type:
+    positive p = 0.001179029
+    negative p = 1.332092e-07
+Confidence intervals:
+direct experimental:   positive  48.72% ( 33.49% -  64.11%)
+                       negative   5.13% (  0.87% -  15.00%)
+indirect experimental: positive  26.09% ( 11.29% -  45.93%)
+                       negative  34.78% ( 17.68% -  55.11%)
+observational:         positive  14.29% (  6.80% -  24.96%)
+                       negative  57.14% ( 44.08% -  69.57%)
+
+Tests for Fig. 2b (organism group)
+----------------------------------
+ANOVA for effect of organism group:
+    positive p = 0.0004080644
+    negative p = 0.0001430741
+ANOVA for effect of organism group with study-type interaction:
+    positive p = 0.001377424
+    negative p = 0.0009021511
+Pairwise comparisons (positive):
+      plants - phytoplankton         plants - animals        plants - bacteria 
+                  0.99071354               0.24825450               0.03817148 
+     phytoplankton - animals phytoplankton - bacteria       animals - bacteria 
+                  0.99112572               0.98979465               0.01344922 
+
+Pairwise comparisons (negative):
+      plants - phytoplankton         plants - animals        plants - bacteria 
+                8.754034e-05             1.020335e-02             5.202713e-01 
+     phytoplankton - animals phytoplankton - bacteria       animals - bacteria 
+                1.867630e-01             8.208677e-03             6.301258e-02 
+
+Confidence intervals:
+animals:       positive  18.75% (  5.02% -  41.72%)
+               negative  56.25% ( 32.39% -  78.25%)
+bacteria:      positive  75.00% ( 40.87% -  95.34%)
+               negative  12.50% (  0.76% -  44.53%)
+fungi:         positive   0.00%
+               negative   0.00%
+lichens:       positive   0.00%
+               negative 100.00%
+macroalgae:    positive   0.00%
+               negative  33.33% (  2.27% -  83.92%)
+phytoplankton: positive   0.00%
+               negative  77.78% ( 55.66% -  92.51%)
+plants:        positive  33.80% ( 23.51% -  45.24%)
+               negative  22.54% ( 13.90% -  33.12%)
+
+Tests for Fig. 2c (evenness index)
+----------------------------------
+ANOVA for effect of evenness index:
+    positive p = 0.120679
+    negative p = 0.119853
+ANOVA for effect of evenness index with study-type interaction:
+    positive p = 0.4083579
+    negative p = 0.3315844
+Confidence intervals:
+Berger-Parker: positive   0.00%
+               negative   0.00%
+Bulla:         positive   0.00%
+               negative 100.00%
+Camargo:       positive   0.00%
+               negative 100.00%
+Eq:            positive   0.00%
+               negative  50.00% (  3.80% -  96.20%)
+Evar:          positive  16.67% (  1.03% -  55.36%)
+               negative  33.33% (  6.48% -  71.92%)
+Gini:          positive 100.00%
+               negative   0.00%
+Heip:          positive  33.33% (  2.27% -  83.92%)
+               negative  33.33% (  2.27% -  83.92%)
+Hill:          positive  14.29% (  0.87% -  49.38%)
+               negative  42.86% ( 12.87% -  77.29%)
+Pielou:        positive  20.34% ( 11.45% -  31.75%)
+               negative  47.46% ( 35.03% -  60.10%)
+Simpson:       positive  41.94% ( 25.72% -  59.43%)
+               negative  19.35% (  8.18% -  35.39%)
+Whittaker:     positive 100.00%
+               negative   0.00%
+functional:    positive  13.33% (  2.35% -  35.76%)
+               negative  46.67% ( 23.48% -  70.91%)
+
+Tests for Fig. 2d (function measure)
+------------------------------------
+ANOVA for effect of function measure (grouped):
+    positive p = 0.1533251
+    negative p = 0.000310494
+ANOVA for effect of function measure (grouped) with study-type interaction:
+    positive p = 0.4668814
+    negative p = 0.06901394
+
+Tests for Fig. 2e (maximum species richness)
+--------------------------------------------
+ANOVA for effect of maximum species richness:
+    positive p = 0.1502835
+    negative p = 0.009570243
+ANOVA for effect of maximum species richness with study-type interaction:
+    positive p = 0.5866147
+    negative p = 0.8537358
+
+Tests for Fig. 2f (study duration)
+----------------------------------
+ANOVA for effect of study duration:
+    positive p = 0.7461704
+    negative p = 0.9665485
+ANOVA for effect of study duration with study-type interaction:
+    positive p = 0.4395903
+    negative p = 0.4592218
