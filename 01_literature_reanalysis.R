@@ -272,8 +272,8 @@ ggsave(file.path(out.dir, "02_d_function_measure.pdf"), plot=measure.plot,
 # ---------------------------------
 species.plot <- ggplot(studies.data, aes(x=richness.maximum, fill=study.type.fine)) +
     geom_histogram(binwidth=1/2, boundary=0) +
-    coord_cartesian(xlim=c(1, 1000), expand=F) +
-    scale_x_log10(breaks=c(1, 3, 10, 30, 100, 300, 1000)) +
+    coord_cartesian(xlim=c(1, NA), expand=F) +
+    scale_x_log10(breaks=breaks_log(n=5), labels=label_number(big.mark="")) +
     study.count.scale() +
     study.type.fill +
     xlab("number of species") + ylab("study count") +
@@ -291,8 +291,8 @@ study.length.plot <- studies.data %>%
     geom_histogram(binwidth=1,
         # Force alignment with units
         boundary=0) +
-    coord_cartesian(xlim=c(0, 10), expand=F) +
-    scale_x_continuous(breaks=breaks_pretty()) +
+    coord_cartesian(xlim=c(0, NA), expand=F) +
+    scale_x_continuous(breaks=breaks_pretty(n=4)) +
     study.count.scale() +
     study.type.fill +
     xlab("duration (years)") + ylab("study count") +
