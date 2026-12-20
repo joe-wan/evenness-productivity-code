@@ -21,8 +21,7 @@ The order, abbreviations, and full species names of the eight species used in th
 | 8 |`Ra`| *Rumex acetosa* L.          |
 
 ## Raw data
-Raw data is available upon request from Jasper van Ruijven ([jasper.vanruijven@wur.nl](mailto:jasper.vanruijven@wur.nl)).
-If using raw data, the code expects the file `03_wageningen_raw_biomass.csv`, which contains the following columns:
+Raw yearly biomass data from the experiment is in `03_wageningen_raw_biomass.csv`, which contains the following columns:
 
 | Fields | Description |
 | --- | --- |

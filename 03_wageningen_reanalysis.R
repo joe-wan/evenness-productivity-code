@@ -52,9 +52,7 @@ if (recalculate) {
     message("Recalculating entire analysis from raw biomass data...")
     # Ensure the file exists
     if (!file.exists(raw.path)) stop(paste0(
-        "Raw biomass not found at ", raw.path, "; stopping.\n",
-        "These data are available on request from Jasper van Ruijven ",
-        "(jasper.vanruijven@wur.nl)."))
+        "Raw biomass not found at ", raw.path, "; stopping.\n"))
     biomass.raw <- read.csv(raw.path, stringsAsFactors=F)
 } else {
     message("Loading summary data from:")

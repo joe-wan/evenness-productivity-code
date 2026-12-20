@@ -14,7 +14,7 @@ The entire analysis is in this base directory, and should be run with this direc
 There are three main scripts, each implementing a different quantitative analysis:
 - `01_literature_reanalysis.R` analyzes the literature results dataset, generating main text Figs. 2a–f as well as Supplementary Fig. S2.1 and Table S2.1.
 - `02_resource_competition.R` simulates the resource competition model from Wan et al. (2025; DOI: [10.1002/ecm.70033](https://doi.org/10.1002/ecm.70033)), generating main text Figs. 4b and 5, plus Supplementary Fig. S3.1. By default, caches and uses the pseudorandom trait values in the file `inputs/02_random_traits.R`; invoke the script with the flag `--recalculate` to regenerate this file.
-- `03_wageningen_reanalysis.R` reanalyzes the Wageningen biodiversity experiment results, generating main text Fig. 6a–c and Supplementary Figs. S4.1–S4.3. By default, uses precalculated evenness/productivity values, monoculture information, and competition coefficients; invoke the script with the flag `--recalculate` to recalculate these values from the raw data (available on request from Jasper van Ruijven: [jasper.vanruijven@wur.nl](mailto:jasper.vanruijven@wur.nl)).
+- `03_wageningen_reanalysis.R` reanalyzes the Wageningen biodiversity experiment results, generating main text Fig. 6a–c and Supplementary Figs. S4.1–S4.3. By default, uses precalculated evenness/productivity values, monoculture information, and competition coefficients; invoke the script with the flag `--recalculate` to recalculate these values from `inputs/03_wageningen_raw_biomass.csv`.
 
 Code files prefixed with 00 are shared helpers:
 - `00_run_all.sh` runs all scripts in the repository.
@@ -31,6 +31,7 @@ Two subdirectories are used for data files:
     - `03_wageningen_coefficients.csv` contains the coefficients of competition models fit to the Wageningen data.
     - `03_wageningen_evenness_productivity.csv` contains evenness and productivity values calculated from the Wageningen data.
     - `03_wageningen_monocultures.csv` contains yearly average monoculture yields for the Wageningen data.
+    - `03_wageningen_raw_biomass.csv` contains raw yearly plot- and species-level species biomass data from the Wageningen biodiversity experiment.
     - `03_wageningen.md` describes the format and fields of data files from the Wageningen reanalysis.
 - `outputs/` contains the exported figures, tables, and other final results from the analyses. We also provide the printed output of the analysis scripts (`outputs/*.log`).
 
@@ -59,8 +60,3 @@ JW wrote all code and documentation in this repository with input from all autho
 ## Funding
 JW is supported by a postdoctoral subsidy from the NTU Office of Research and Development (114L4000-1) and an FWF ESPRIT Fellowship.
 This research was funded in whole or in part by the Austrian Science Fund (FWF) [10.55776/ESP4321625](https://doi.org/10.55776/ESP4321625).
-
-
-## License
-Except where otherwise noted, this repository is licensed under the
-[Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/).
